@@ -1,0 +1,3 @@
+When registering for courses, it is difficult for students who have not taken the courses to anticipate their level of difficulty in advance. As a result, many make poor choices—such as taking three laboratory courses in a single semester or taking Advanced Programming and the Artificial Intelligence Chemistry Lab in the same term. Most students rely on rumors and advice from seniors, but as Figure 1 below shows, such information is neither objective nor reliably accurate.
+
+We make program that gives advice to struggling students from SSHS.
